@@ -1,0 +1,31 @@
+keyword,venue,papers_both,keyword_papers,confidence_pct,lift
+smart contract,Blockchain,59,2064,2.86,87.32
+speech recognition,ASRU,151,3946,3.83,84.04
+smart contract,ICBC,48,2064,2.33,83.69
+remote sensing,Agro-Geoinformatics,79,3954,2.0,69.76
+speech recognition,INTERSPEECH,995,3946,25.22,46.93
+remote sensing,IGARSS,1733,3954,43.83,44.55
+autonomous driving,IV,193,2871,6.72,44.07
+autonomous driving,ITSC,259,2871,9.02,27.34
+smart contract,ASE,40,2064,1.94,19.4
+speech recognition,ICASSP,713,3946,18.07,17.11
+large language model,EMNLP,1291,15011,8.6,12.68
+diffusion model,ICLR,251,4288,5.85,11.39
+large language model,ACL,1001,15011,6.67,11.19
+diffusion model,CVPR,395,4288,9.21,10.57
+autonomous driving,ICRA,150,2871,5.22,8.46
+object detection,ICCV,290,7969,3.64,8.38
+object detection,CVPR,579,7969,7.27,8.34
+diffusion model,NeurIPS,409,4288,9.54,7.63
+federated learning,GLOBECOM,305,7869,3.88,7.0
+federated learning,ICC,279,7869,3.55,6.3
+graph neural network,IJCNN,248,7826,3.17,5.47
+reinforcement learning,ICML,735,20002,3.67,5.4
+reinforcement learning,NeurIPS,1095,20002,5.47,4.38
+graph neural network,AAAI,284,7826,3.63,3.94
+large language model,NeurIPS,723,15011,4.82,3.85
+object detection,AAAI,238,7969,2.99,3.25
+reinforcement learning,AAAI,596,20002,2.98,3.24
+graph neural network,NeurIPS,308,7826,3.94,3.15
+federated learning,NeurIPS,193,7869,2.45,1.96
+remote sensing,ICASSP,68,3954,1.72,1.63

@@ -1,0 +1,14 @@
+paradigm,total_papers,share_2015_pct,share_2025_pct,peak_year,peak_share_pct
+LLM & Foundation Models,29801,0.0012,8.6731,2025,8.6731
+Transformer & Attention,21307,0.0558,2.0362,2023,2.1576
+Deep Learning,55258,0.5753,1.933,2020,3.7804
+Reinforcement Learning,22085,0.1513,1.7512,2025,1.7512
+IoT & Edge Computing,31462,0.6051,1.1679,2019,2.2154
+Diffusion Models,4666,0.0081,1.0036,2025,1.0036
+Federated Learning,7905,0.0,0.9264,2024,0.9462
+Graph Neural Networks,9121,0.0,0.8097,2023,0.8785
+Blockchain & Web3,15397,0.0459,0.728,2020,1.1315
+GAN & Adversarial,9450,0.0298,0.3988,2022,0.7357
+AI Agents & Agentic,807,0.0031,0.3302,2025,0.3302
+Quantum Computing,2299,0.0143,0.2711,2025,0.2711
+Big Data & Cloud,14204,1.1909,0.1719,2016,1.2425

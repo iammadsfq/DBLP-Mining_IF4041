@@ -1,0 +1,12 @@
+metric,value
+openalex_id_cs_works,360138
+dblp_2018_2026_dois,3176318
+joined_papers,7216
+match_rate_vs_openalex_pct,2.00
+unique_id_edu_institutions,452
+ptn_bh_authorship_pct,50.98
+ptn_nonbh_authorship_pct,10.38
+pts_authorship_pct,38.47
+unknown_authorship_pct,0.17
+papers_with_industry_coaffil,3
+papers_with_intl_coauthor,2909

@@ -1,0 +1,2 @@
+n_authors,n_positives,pos_rate_pct,stop_rule_triggered,gate_pass,reason
+514,1,0.195,True,False,positives < 60 (Indonesian company co-affiliation too sparse in OpenAlex DBLP)

@@ -1,0 +1,4 @@
+representation,count,retention_pct,reduction_pct
+All Frequent Itemsets,1197,100.0,0.0
+Closed Frequent Itemsets,1197,100.0,0.0
+Maximal Frequent Itemsets (FPMax),801,66.92,33.08

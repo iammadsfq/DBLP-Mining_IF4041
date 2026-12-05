@@ -1,8 +1,11 @@
 data/raw/*
 data/processed/*
+data/kemdiktisaintek/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
+.env
+.env.*
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/

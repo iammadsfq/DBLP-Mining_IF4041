@@ -1,0 +1,9 @@
+workshop_venue,main_venue,pair,total_ws_authors,graduated_after_ws,same_or_prior_main,graduation_rate_pct,any_main_rate_pct
+ICSE (Companion Volume),ICSE,ICSE (Companion Volume) -> ICSE,2201,308,450,13.99,34.44
+AAAI Workshops,AAAI,AAAI Workshops -> AAAI,884,122,225,13.8,39.25
+CHI Extended Abstracts,CHI,CHI Extended Abstracts -> CHI,16156,2017,3282,12.48,32.8
+CVPR Workshops,CVPR,CVPR Workshops -> CVPR,18368,2061,3655,11.22,31.12
+EMNLP (Findings),EMNLP,EMNLP (Findings) -> EMNLP,16270,1642,5165,10.09,41.84
+ACL (Findings),ACL,ACL (Findings) -> ACL,13171,1004,4710,7.62,43.38
+WWW (Companion Volume),WWW,WWW (Companion Volume) -> WWW,9531,684,1212,7.18,19.89
+ICCVW,ICCV,ICCVW -> ICCV,5797,196,1292,3.38,25.67

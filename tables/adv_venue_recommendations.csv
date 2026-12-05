@@ -1,0 +1,7 @@
+profile,seed_venues,rec_1,rec_2,rec_3
+ML + Vision Researcher,"NeurIPS, CVPR",ICLR (0.99),ICCV (0.99),ICML (0.99)
+NLP + ML Researcher,"ACL (1), EMNLP",EMNLP (Findings) (1.00),ACL (Findings) (1.00),SIGIR (0.99)
+Robotics Engineer,"ICRA, IROS",CASE (0.97),IV (0.97),ITSC (0.96)
+Telecom / Networking,"ICC, GLOBECOM",WCNC (1.00),VTC Fall (0.99),VTC Spring (0.98)
+HCI & Web Researcher,"CHI, WWW",WWW (Companion Volume) (0.97),SIGIR (0.97),ACL (1) (0.97)
+Control & Power Systems,"CDC, ACC",CASE (0.95),IECON (0.91),IROS (0.91)

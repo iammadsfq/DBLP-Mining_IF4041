@@ -1,0 +1,4 @@
+role,unique_authors,mean_papers,mean_unique_venues,p95_unique_venues,pct_multi_venue
+First Author (Lead / Student),836118,2.25,1.899,5.0,37.33
+Last Author (Senior / PI),502943,3.741,2.465,9.0,35.16
+Cohort 2015-17 First-Only -> Active 2022-25,59635,27.32,15.49,56.69,218251.0
