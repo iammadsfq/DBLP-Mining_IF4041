@@ -248,6 +248,22 @@ typst compile --root . reports/presentasi.typ reports/presentasi.pdf
   - Begitu menembus venue DBLP, tingkat *Top-Quartile* nyaris identik lintas tier (`PTN-BH` **26,1%**, `PTN-nonBH` **27,1%**, `PTS` **26,8%**).
   - Menariknya, `PTN-nonBH` mencatat proporsi tertinggi pada **kolaborasi lintas-kampus (50,2%)** dan **kolaborasi internasional (44,6%)** (jauh di atas `PTN-BH` 25,9% & 32,8%), menunjukkan bahwa konsorsium antar-kampus dan jejaring internasional merupakan mekanisme utama peneliti non-PTN-BH menembus publikasi CS bereputasi.
 
+### 6.3 Pivot v3: Keputusan Kebijakan Berbasis Sinyal Kuat untuk Kemendikbudristek
+
+Menindaklanjuti hasil jujur v2 (kegagalan sinyal industri domestik di data terbuka), dikembangkan tiga modul lanjutan (**v3**, **nol biaya API tambahan** pada 7.216 paper lokal) yang menyasar KPI nyata Kemendikbudristek (*IKU 5 & 6, WCU, RIKUB, World Class Professor*):
+
+1. **Track A v3 — High-Impact Grant KPI Blueprint ([track_a_v3.py](file:///Users/macintoshhd/Documents/School/IF4140-Penambangan%20Data/DBLP-Mining_IF4041/src/kemdiktisaintek/track_a_v3.py), Fig [15a](file:///Users/macintoshhd/Documents/School/IF4140-Penambangan%20Data/DBLP-Mining_IF4041/outputs/figures/15a_kemdikti_v3_impact_blueprint.png))**:
+   - Menambahkan fitur `Venue_Journal` (`venue_type == "article"`) dan luaran `Out_Top10` ($\tilde{r}_p \ge 0,90$) di samping `Out_Top25` ($\ge 0,75$).
+   - **Hasil**: **16 aturan lolos** Wilson 95% LB $\ge 1,5$ lintas 59–242 kampus. Jurnal DBLP mencatat **43,2%** *Top-Quartile* & **18,1%** *Top-10%* dibanding konferensi (`10,5%` & `3,5%` — *multiplier* **4,1×–5,1×**), dengan aturan tertinggi `Tier_PTS + Venue_Journal -> Out_Top10` (**LB = 1,80×**, `n=964`, 118 kampus) dan `Collab_Intl + Venue_Journal -> Out_Top10` (**LB = 1,79×**, `n=1.082`, 87 kampus).
+2. **Track B v3 — Hidden Champions Breakthrough ML ([track_b_v3.py](file:///Users/macintoshhd/Documents/School/IF4140-Penambangan%20Data/DBLP-Mining_IF4041/src/kemdiktisaintek/track_b_v3.py), Fig [15b](file:///Users/macintoshhd/Documents/School/IF4140-Penambangan%20Data/DBLP-Mining_IF4041/outputs/figures/15b_kemdikti_v3_hidden_champions.png))**:
+   - Memperluas kohort ke `min_pubs >= 2` (**789 peneliti aktif** 2018–22 → 2023–25) dengan 12 fitur bebas kebocoran (`T = 2022`), mengevaluasi dua target terobosan pada subgrup *non-PTN-BH tanpa rekam jejak sebelumnya* menggunakan `GroupKFold(5)` berbasis `home_inst`:
+     - **Model B1 (*First International Collaboration*)**: OOF **ROC-AUC = 0,754 / PR-AUC = 0,777** (mengungguli baseline 2-fitur `0,619/0,640`). Pada subgrup target (`n = 176`, **49 positif / 27,8%**), **Lift@Top-10% = 1,69×** (LightGBM) dan **1,90×** (Logistic baseline).
+     - **Model B2 (*First Top-Quartile Impact*)**: OOF **ROC-AUC = 0,651 / PR-AUC = 0,653** (`n = 155`, **46 positif / 29,7%**, Lift@Top-10% = **1,35×**).
+   - Skor segar **2021–2025** (`T = 2025`) menghasilkan `kemdikti_v3_watchlist_intl_top50.csv` (`493` kandidat) dan `kemdikti_v3_watchlist_topq_top50.csv` (`480` kandidat) untuk *outreach* WCP & mobilitas riset.
+3. **Track C — RIKUB Consortium Matchmaker & Bilateral Mobility ROI ([track_c_consortium.py](file:///Users/macintoshhd/Documents/School/IF4140-Penambangan%20Data/DBLP-Mining_IF4041/src/kemdiktisaintek/track_c_consortium.py), Fig [15c](file:///Users/macintoshhd/Documents/School/IF4140-Penambangan%20Data/DBLP-Mining_IF4041/outputs/figures/15c_kemdikti_v3_rikub_and_bilateral.png))**:
+   - **RIKUB Matchmaker**: Membangun vektor TF-IDF `(method, applied_sector, venue_key)` untuk seluruh kampus dengan $\ge 20$ paper, menyaring pasangan *PTN-BH × Non-PTN-BH/PTS* yang memiliki **0 co-authored paper** sebelumnya, lalu meranking **Top-25 pasangan konsorsium** (`UNP × UNJ` InfoSys `cos=0,84`, `UGM × UNSRI` Networks `0,69`, `USK × Telkom U/PENS` CV & PR `0,60–0,66`, `UNPAD × UNUD` `0,61`).
+   - **Bilateral Partner ROI**: Mengekstrak kode negara mitra asing dari `openalex_raw.jsonl` untuk paper 2018–2023. Temuan mengejutkan: **Jepang** (`301` paper, mitra #3 terbesar) memiliki tingkat *Top-Quartile* di bawah baseline (**20,3%** vs `25,2%`), sedangkan **AS (`46,7%`), Tiongkok (`46,0%`), Arab Saudi (`49,0%`), Australia (`40,6%`), dan Korea Selatan (`40,5%`)** menghasilkan ROI dampak >2× lebih tinggi.
+
 ---
 
 ## 7. Keterbatasan Metodologis & Ringkasan Verifikasi

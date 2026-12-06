@@ -972,6 +972,33 @@ Eksperimen dijalankan pada *Author-Year-Based Transactional Database* (`4.088.55
 )
 ]
 
+== Lanjutan 6d — Pivot Kemendikbudristek v3: Blueprint Dampak (Track A)
+
+#align(center)[#image("figures/15a_kemdikti_v3_impact_blueprint.png", width: 73%)]
+#v(-0.15cm)
+#text(size: 8.4pt)[
+- *Multiplier 4,1×–5,1× Jurnal DBLP vs Konferensi*: Pada `4.924` paper CS Indonesia (2018–2023), publikasi *DBLP Journal (`article`)* mencapai *43,2%* _Top-Quartile_ & *18,1%* _Top-10%_ (vs konferensi `10,5%` & `3,5%`) — pola ini konsisten di seluruh tier (`PTS + Journal`: *46,3%* Top-Q, *20,5%* Top-10%).
+- *16 Aturan Lolos Evidence Gate (Wilson 95% LB $gt.eq 1,5$)*: `PTS + Journal -> Top10%` (*LB 1,80×*, 118 kampus), `Intl + Journal -> Top10%` (*LB 1,79×*, 87 kampus), `CV & PR + Journal -> Top25%` (*LB 1,73×*), dan `CrossCampus + Journal -> Top25%` (*LB 1,67×*, 202 kampus). *Aksi*: geser bobot KPI hibah BIMA/DRTPM ke ekstensi jurnal bereputasi + kolaborasi lintas-kampus.
+]
+
+== Lanjutan 6e — Hidden Champions v3: Prediksi Global & Top-Q (Track B)
+
+#align(center)[#image("figures/15b_kemdikti_v3_hidden_champions.png", width: 73%)]
+#v(-0.15cm)
+#text(size: 8.4pt)[
+- *Pivot Target KPI (`N = 789` peneliti aktif, `GroupKFold(5)` berbasis kampus)*: Model *B1 (First International Collab)* mencapai *ROC-AUC 0,754 / PR-AUC 0,777* (jauh di atas baseline `0,619/0,640`); pada subgrup target _non-PTN-BH tanpa kolaborasi global sebelumnya_ (`n = 176`, *49 positif*), *Lift\@Top-10%* mencapai *1,69×* (LightGBM) dan *1,90×* (Logistic 2-fitur).
+- *Watchlist Segar 2021–2025*: Menghasilkan daftar *Top-50 Hidden Champions* non-PTN-BH & Luar Jawa (`493` kandidat B1, `480` kandidat B2 — misal peneliti produktif di UMI Makassar, UNSRAT Manado, UNJ, Telkom U, Binus, UMS) siap sasaran hibah *World Class Professor (WCP)* & mobilitas riset.
+]
+
+== Lanjutan 6f — Matchmaker Konsorsium RIKUB & Peta Mitra Bilateral (Track C)
+
+#align(center)[#image("figures/15c_kemdikti_v3_rikub_and_bilateral.png", width: 73%)]
+#v(-0.15cm)
+#text(size: 8.4pt)[
+- *Kejutan ROI Mitra Bilateral (2018–2023)*: Mitra #3 terbesar secara volume, *Jepang (`301` paper)*, justru mencatat _Top-Quartile_ *di bawah baseline* (*20,3%* vs `25,2%`; Top-10% hanya `8,0%`). Sebaliknya, *AS (`46,7%`), Tiongkok (`46,0%`), Arab Saudi (`49,0%`), Australia (`40,6%`), dan Korsel (`40,5%`)* memberi ROI dampak >2× — dasar tajam untuk alokasi hibah mobilitas bilateral.
+- *RIKUB Cross-Tier Matchmaker*: Memetakan *25 pasangan kampus belum pernah berkolaborasi* (0 co-paper) dengan kemiripan tematik TF-IDF tinggi (`cos = 0,55–0,84`), misal `UNP × UNJ` (InfoSys `0,84`), `UGM × UNSRI` (Networks `0,69`), `USK × Telkom U/PENS` (CV & PR `0,60–0,66`), dan `UNPAD × UNUD` (`0,61`).
+]
+
 // =========================================================================
 = Keterbatasan & Kesimpulan (Bagian F & H)
 // =========================================================================

@@ -1,0 +1,51 @@
+author_id,author_name,home_inst_name,home_tier,is_java,pubs,journal_ratio,venue_diversity,cross_campus_ratio,mean_cite_pct,coauthor_degree,p_first_topq
+https://openalex.org/A5066179425,Yusuf Sulistyo Nugroho,Muhammadiyah University of Surakarta,PTS,1,4,0.75,4.0,0.25,0.49496484178804623,21.0,0.7832
+https://openalex.org/A5053348685,Sofia Naning Hertiana,Telkom University,PTS,1,9,0.0,5.0,0.2222222222222222,0.4350356552616723,29.0,0.7312
+https://openalex.org/A5055645464,Muhamad Dwisnanto Putro,Sam Ratulangi University,PTN-nonBH,0,18,0.2777777777777778,7.0,0.0,0.4460084679558833,21.0,0.7234
+https://openalex.org/A5025579710,Lindung Parningotan Manik,Universitas Nusa Mandiri,PTS,1,10,0.5,7.0,0.2,0.3655670565238326,37.0,0.6985
+https://openalex.org/A5072924723,Felix Indra Kurniadi,Binus University,PTS,1,9,0.0,4.0,0.0,0.32938096243288234,29.0,0.6638
+https://openalex.org/A5074076109,Naoyuki Kubota,Politeknik Elektronika Negeri Surabaya,PTN-nonBH,1,16,0.5625,11.0,0.5625,0.37939759898046455,27.0,0.6566
+https://openalex.org/A5070266538,Satria Mandala,Telkom University,PTS,1,3,1.0,3.0,1.0,0.6287359004604994,22.0,0.625
+https://openalex.org/A5044448641,Kang-Hyun Jo,Sam Ratulangi University,PTN-nonBH,0,16,0.3125,9.0,0.0625,0.5003823212797144,18.0,0.6233
+https://openalex.org/A5024472245,Achmad Rizal,Telkom University,PTS,1,5,1.0,4.0,0.2,0.613982133520645,10.0,0.6037
+https://openalex.org/A5012864809,Dafik Dafik,Universitas Jember,PTN-nonBH,1,10,1.0,5.0,0.6,0.32962634478364083,21.0,0.6025
+https://openalex.org/A5062346777,Arfive Gandhi,Telkom University,PTS,1,6,0.16666666666666666,5.0,0.16666666666666666,0.4407210662963019,17.0,0.5994
+https://openalex.org/A5004083299,Ang Swat Lin Lindawati,Binus University,PTS,1,4,0.0,4.0,0.0,0.3810620075593337,12.0,0.5928
+https://openalex.org/A5001579890,Muhammad Faris Ruriawan,Telkom University,PTS,1,3,0.6666666666666666,3.0,0.0,0.5567946556181851,21.0,0.5925
+https://openalex.org/A5001384156,Yudha Purwanto,Telkom University,PTS,1,3,0.6666666666666666,3.0,0.0,0.5567946556181851,21.0,0.5925
+https://openalex.org/A5012557983,Ida Wahidah,Telkom University,PTS,1,3,0.0,3.0,0.0,0.48806828218592924,11.0,0.5915
+https://openalex.org/A5043349479,Sugondo Hadiyoso,Telkom University,PTS,1,5,0.8,4.0,0.2,0.6421795605396515,10.0,0.586
+https://openalex.org/A5013489497,Nunung Nurul Qomariyah,Binus University,PTS,1,5,0.4,5.0,0.0,0.41565498459081346,11.0,0.5836
+https://openalex.org/A5067398940,Gusti Pangestu,Binus University,PTS,1,8,0.375,4.0,0.25,0.36006688324201697,25.0,0.5831
+https://openalex.org/A5062612161,Nur Uddin,Universitas Pembangunan Jaya,PTS,1,3,0.0,1.0,0.3333333333333333,0.3334195586551778,10.0,0.5634
+https://openalex.org/A5006275619,Moch Arief Soeleman,Universitas Dian Nuswantoro,PTS,1,4,0.75,4.0,0.5,0.38191230486685035,25.0,0.5612
+https://openalex.org/A5043426809,Indrarini Dyah Irawati,Telkom University,PTS,1,7,0.5714285714285714,7.0,0.14285714285714285,0.4910044278162576,14.0,0.5584
+https://openalex.org/A5089896404,Hady Pranoto,Binus University,PTS,1,8,0.25,4.0,0.0,0.4339105173066824,19.0,0.5575
+https://openalex.org/A5003437168,Nengah Widya Utami,Universitas Primakara,PTS,0,4,0.0,3.0,0.5,0.42574896694214875,12.0,0.5559
+https://openalex.org/A5008932524,Eni Irfiani,Universitas Bina Sarana Informatika,PTS,1,2,0.0,1.0,0.0,0.34142561983471076,10.0,0.5401
+https://openalex.org/A5054448823,Sriyadi,Universitas Bina Sarana Informatika,PTS,1,2,0.0,1.0,0.0,0.34142561983471076,10.0,0.5401
+https://openalex.org/A5102723788,Fernando B Siahaan,Universitas Bina Sarana Informatika,PTS,1,2,0.0,1.0,0.0,0.34142561983471076,10.0,0.5401
+https://openalex.org/A5057879006,Rahmi Amtha,Universitas Trisakti,PTS,1,2,0.0,2.0,0.0,0.6278787878787879,16.0,0.5343
+https://openalex.org/A5037753365,Abdullah Iskandar,Telkom University,PTS,1,2,0.0,1.0,0.0,0.4027777777777778,8.0,0.521
+https://openalex.org/A5010613480,Adri Priadana,Sam Ratulangi University,PTN-nonBH,0,13,0.07692307692307693,6.0,0.0,0.4494229373908519,10.0,0.5181
+https://openalex.org/A5003972682,Yohannes Kurniawan,Binus University,PTS,1,11,0.0,6.0,0.45454545454545453,0.2149374248372011,32.0,0.5065
+https://openalex.org/A5008667081,Ema Rachmawati,Telkom University,PTS,1,7,0.2857142857142857,6.0,0.14285714285714285,0.3899554554902149,14.0,0.502
+https://openalex.org/A5027161003,Ari Kusumaningsih,Universitas Trunodjoyo Madura,PTS,1,4,0.25,4.0,0.75,0.34050881520801307,11.0,0.4945
+https://openalex.org/A5060976134,Andi Pramono,Binus University,PTS,1,2,0.0,2.0,0.5,0.280939226519337,10.0,0.4927
+https://openalex.org/A5103276500,Wei Hong Chin,Politeknik Elektronika Negeri Surabaya,PTN-nonBH,1,4,0.5,4.0,0.75,0.506645920819629,5.0,0.4918
+https://openalex.org/A5043344704,Agustinus Bandur,Binus University,PTS,1,3,0.3333333333333333,3.0,0.0,0.596030560947688,10.0,0.4911
+https://openalex.org/A5035911229,Rima Tri Wahyuningrum,Universitas Trunodjoyo Madura,PTS,1,4,0.5,4.0,0.75,0.37709628077275137,12.0,0.4906
+https://openalex.org/A5025401559,Gustientiedina Gustientiedina,Institut Bisnis dan Teknologi Pelita Indonesia,PTS,1,2,1.0,2.0,1.0,0.5648449099318082,14.0,0.4863
+https://openalex.org/A5025702566,Tua A. Tamba,Parahyangan Catholic University,PTS,1,7,0.2857142857142857,6.0,0.2857142857142857,0.21445292405214997,6.0,0.4817
+https://openalex.org/A5003851271,Jeklin Harefa,Binus University,PTS,1,2,0.0,2.0,0.0,0.42941939265468676,10.0,0.4808
+https://openalex.org/A5110502757,Deden Witarsyah,Telkom University,PTS,1,3,0.0,3.0,1.0,0.16227039874098695,10.0,0.4761
+https://openalex.org/A5051252498,Muhammad Izman Herdiansyah,Universitas Bina Darma,PTS,1,2,0.0,2.0,1.0,0.22734499205087438,6.0,0.4695
+https://openalex.org/A5021674632,Riswan Efendi,Universitas Islam Negeri Sultan Syarif Kasim Riau,PTN-nonBH,0,6,0.5,4.0,0.8333333333333334,0.2527091524655563,23.0,0.4689
+https://openalex.org/A5063378766,Moeljono Widjaja,Multimedia Nusantara University,PTS,1,4,0.5,4.0,0.0,0.47197853389364086,4.0,0.4659
+https://openalex.org/A5001380601,Adnan Rachmat Anom Besari,Politeknik Elektronika Negeri Surabaya,PTN-nonBH,1,9,0.3333333333333333,7.0,0.6666666666666666,0.413901373899552,10.0,0.464
+https://openalex.org/A5015114503,Apriandy Angdresey,De La Salle Catholic University,PTS,1,2,0.0,1.0,0.0,0.3459856915739269,3.0,0.4638
+https://openalex.org/A5081147589,Ariyono Setiawan,Politeknik Penerbangan Surabaya,PTS,1,3,0.3333333333333333,2.0,0.6666666666666666,0.4953236914600551,10.0,0.4625
+https://openalex.org/A5110610475,Sasmoko,Binus University,PTS,1,2,0.0,2.0,1.0,0.34122718901724425,3.0,0.4602
+https://openalex.org/A5034548445,Benny Benny,Binus University,PTS,1,2,0.0,1.0,0.0,0.34142561983471076,2.0,0.4594
+https://openalex.org/A5045002262,Janson Hendryli,Tarumanagara University,PTS,1,4,0.25,4.0,0.0,0.418675375304397,6.0,0.4585
+https://openalex.org/A5038364109,Willy Kristian,Binus University,PTS,1,3,0.0,1.0,0.0,0.2941537794478971,10.0,0.4569

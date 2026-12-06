@@ -1,0 +1,9 @@
+tier,venue_type,papers,top25_pct,top10_pct,intl_pct
+All Tiers,DBLP Journal,2214,43.18,18.07,48.87
+All Tiers,DBLP Conference,2710,10.48,3.51,27.31
+PTN-BH,DBLP Journal,1210,43.97,17.36,41.98
+PTN-BH,DBLP Conference,1250,8.72,3.28,23.84
+PTN-nonBH,DBLP Journal,410,38.05,16.83,40.98
+PTN-nonBH,DBLP Conference,236,8.05,1.27,50.85
+PTS,DBLP Journal,964,46.27,20.54,49.79
+PTS,DBLP Conference,1374,13.1,4.51,26.06

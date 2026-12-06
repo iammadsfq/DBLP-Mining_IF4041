@@ -1,0 +1,26 @@
+anchor_ptnbh,anchor_papers,partner_campus,partner_tier,partner_island,partner_papers,cross_island_bridge,thematic_cosine,shared_focal_area,match_score
+Universitas Negeri Padang,103,State University of Jakarta,PTN-nonBH,Java,50,True,0.842,Information Systems,1.654
+Universitas Gadjah Mada,441,Sriwijaya University,PTN-nonBH,NonJava,62,True,0.692,Computer Networks and Communications,1.432
+Universitas Syiah Kuala,71,Telkom University,PTS,Java,608,True,0.663,Computer Vision and Pattern Recognition,1.417
+Universitas Syiah Kuala,71,Universitas Dian Nuswantoro,PTS,Java,77,True,0.623,Computer Vision and Pattern Recognition,1.33
+Universitas Syiah Kuala,71,Politeknik Elektronika Negeri Surabaya,PTN-nonBH,Java,83,True,0.601,Computer Vision and Pattern Recognition,1.285
+Diponegoro University,88,Universitas Islam Indonesia,PTS,Java,91,False,0.613,Artificial Intelligence,1.194
+Universitas Sumatera Utara,47,Universitas Muhammadiyah Tasikmalaya,PTS,Java,35,True,0.66,Computer Vision and Pattern Recognition,1.181
+Padjadjaran University,71,Udayana University,PTN-nonBH,NonJava,46,True,0.605,Computer Vision and Pattern Recognition,1.163
+Universitas Gadjah Mada,441,Satya Wacana Christian University,PTS,Java,95,False,0.583,Computer Vision and Pattern Recognition,1.155
+Universitas Negeri Padang,103,Atma Jaya University Yogyakarta,PTS,Java,45,True,0.589,Human-Computer Interaction,1.126
+Universitas Negeri Surabaya,53,Universitas Pendidikan Ganesha,PTN-nonBH,NonJava,34,True,0.617,Information Systems,1.095
+Universitas Negeri Padang,103,Politeknik Negeri Malang,PTN-nonBH,Java,46,True,0.554,Information Systems,1.066
+Institut Teknologi Sepuluh Nopember,587,Muhammadiyah University of Yogyakarta,PTS,Java,80,False,0.55,Artificial Intelligence,1.05
+University of Indonesia,705,Islamic University of Riau,PTN-nonBH,NonJava,28,True,0.623,Artificial Intelligence,1.048
+Universitas Airlangga,137,Universitas Ahmad Dahlan,PTS,Java,58,False,0.591,Artificial Intelligence,1.047
+Universitas Sumatera Utara,47,University of Surabaya,PTS,Java,37,True,0.569,Artificial Intelligence,1.034
+Universitas Sumatera Utara,47,Institut Teknologi Telkom Purwokerto,PTS,Java,35,True,0.567,Artificial Intelligence,1.014
+Diponegoro University,88,Multimedia Nusantara University,PTS,Java,53,False,0.57,Artificial Intelligence,0.987
+Universitas Gadjah Mada,441,Maranatha Christian University,PTS,Java,61,False,0.546,Information Systems,0.978
+Padjadjaran University,71,Gunadarma University,PTS,Java,23,False,0.666,Artificial Intelligence,0.92
+Indonesia University of Education,70,Mercu Buana University,PTS,Java,43,False,0.557,Computer Vision and Pattern Recognition,0.916
+Bandung Institute of Technology,668,Politeknik Statistika STIS,PTS,Java,22,False,0.647,Information Systems,0.881
+University of Indonesia,705,Petra Christian University,PTS,Java,40,False,0.545,Artificial Intelligence,0.879
+Padjadjaran University,71,Sampoerna University,PTS,Java,31,False,0.566,Artificial Intelligence,0.852
+State University of Malang,201,Binus University,PTS,Java,803,False,0.355,Information Systems,0.819
